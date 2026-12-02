@@ -1,0 +1,5 @@
+Controller of Examinations
+Notice
+Date: June 25, 2026
+
+The department is organizing a seminar on machine learning for all students on August 26, 2026. Entry is open and no registration is needed.

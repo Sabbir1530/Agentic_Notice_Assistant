@@ -1,0 +1,502 @@
+{
+  "001": {
+    "schema_version": 1,
+    "notice_type": "exam_schedule",
+    "issuing_office": "Office of the Registrar",
+    "issue_date": "2026-06-17",
+    "deadline": null,
+    "audience": "undergraduate",
+    "action_required": false,
+    "contact_email": null
+  },
+  "002": {
+    "schema_version": 1,
+    "notice_type": "admission",
+    "issuing_office": "Controller of Examinations",
+    "issue_date": "2026-01-06",
+    "deadline": "2026-01-18",
+    "audience": "undergraduate",
+    "action_required": true,
+    "contact_email": "exams@northfield.example.edu"
+  },
+  "003": {
+    "schema_version": 1,
+    "notice_type": "scholarship",
+    "issuing_office": "Office of Admissions",
+    "issue_date": "2026-07-02",
+    "deadline": "2026-07-31",
+    "audience": "graduate",
+    "action_required": true,
+    "contact_email": "admissions@northfield.example.edu"
+  },
+  "004": {
+    "schema_version": 1,
+    "notice_type": "fee_deadline",
+    "issuing_office": "Controller of Examinations",
+    "issue_date": "2026-12-01",
+    "deadline": "2026-12-27",
+    "audience": "all_students",
+    "action_required": true,
+    "contact_email": null
+  },
+  "005": {
+    "schema_version": 1,
+    "notice_type": "holiday",
+    "issuing_office": "Student Financial Aid Office",
+    "issue_date": "2026-10-31",
+    "deadline": null,
+    "audience": "faculty",
+    "action_required": false,
+    "contact_email": "finaid@northfield.example.edu"
+  },
+  "006": {
+    "schema_version": 1,
+    "notice_type": "result_publication",
+    "issuing_office": "Office of Student Affairs",
+    "issue_date": "2026-01-30",
+    "deadline": "2026-03-11",
+    "audience": "graduate",
+    "action_required": true,
+    "contact_email": "studentaffairs@northfield.example.edu"
+  },
+  "007": {
+    "schema_version": 1,
+    "notice_type": "class_suspension",
+    "issuing_office": "Accounts Office",
+    "issue_date": "2026-10-11",
+    "deadline": null,
+    "audience": "undergraduate",
+    "action_required": false,
+    "contact_email": "accounts@northfield.example.edu"
+  },
+  "008": {
+    "schema_version": 1,
+    "notice_type": "event",
+    "issuing_office": "Office of Student Affairs",
+    "issue_date": "2026-05-22",
+    "deadline": null,
+    "audience": "graduate",
+    "action_required": false,
+    "contact_email": "studentaffairs@northfield.example.edu"
+  },
+  "009": {
+    "schema_version": 1,
+    "notice_type": "exam_schedule",
+    "issuing_office": "Department of Computer Science",
+    "issue_date": "2026-09-16",
+    "deadline": null,
+    "audience": "undergraduate",
+    "action_required": false,
+    "contact_email": null
+  },
+  "010": {
+    "schema_version": 1,
+    "notice_type": "admission",
+    "issuing_office": "Student Financial Aid Office",
+    "issue_date": "2026-09-25",
+    "deadline": "2026-10-18",
+    "audience": "undergraduate",
+    "action_required": true,
+    "contact_email": null
+  },
+  "011": {
+    "schema_version": 1,
+    "notice_type": "scholarship",
+    "issuing_office": "Office of Admissions",
+    "issue_date": "2026-02-23",
+    "deadline": "2026-03-14",
+    "audience": "undergraduate",
+    "action_required": true,
+    "contact_email": null
+  },
+  "012": {
+    "schema_version": 1,
+    "notice_type": "fee_deadline",
+    "issuing_office": "Department of Computer Science",
+    "issue_date": "2026-04-16",
+    "deadline": "2026-05-08",
+    "audience": "all_students",
+    "action_required": true,
+    "contact_email": null
+  },
+  "013": {
+    "schema_version": 1,
+    "notice_type": "holiday",
+    "issuing_office": "Office of Admissions",
+    "issue_date": "2026-10-30",
+    "deadline": null,
+    "audience": "all_students",
+    "action_required": false,
+    "contact_email": null
+  },
+  "014": {
+    "schema_version": 1,
+    "notice_type": "result_publication",
+    "issuing_office": "Accounts Office",
+    "issue_date": "2026-03-27",
+    "deadline": "2026-04-11",
+    "audience": "graduate",
+    "action_required": true,
+    "contact_email": null
+  },
+  "015": {
+    "schema_version": 1,
+    "notice_type": "class_suspension",
+    "issuing_office": "Office of the Registrar",
+    "issue_date": "2026-07-23",
+    "deadline": null,
+    "audience": "all_students",
+    "action_required": false,
+    "contact_email": null
+  },
+  "016": {
+    "schema_version": 1,
+    "notice_type": "event",
+    "issuing_office": "Office of Admissions",
+    "issue_date": "2026-03-08",
+    "deadline": "2026-04-15",
+    "audience": "faculty",
+    "action_required": true,
+    "contact_email": "admissions@northfield.example.edu"
+  },
+  "017": {
+    "schema_version": 1,
+    "notice_type": "exam_schedule",
+    "issuing_office": "Department of Computer Science",
+    "issue_date": "2026-07-28",
+    "deadline": null,
+    "audience": "undergraduate",
+    "action_required": false,
+    "contact_email": null
+  },
+  "018": {
+    "schema_version": 1,
+    "notice_type": "admission",
+    "issuing_office": "Student Financial Aid Office",
+    "issue_date": "2026-01-15",
+    "deadline": "2026-01-30",
+    "audience": "undergraduate",
+    "action_required": true,
+    "contact_email": "finaid@northfield.example.edu"
+  },
+  "019": {
+    "schema_version": 1,
+    "notice_type": "scholarship",
+    "issuing_office": "Department of Computer Science",
+    "issue_date": "2026-08-05",
+    "deadline": "2026-08-17",
+    "audience": "graduate",
+    "action_required": true,
+    "contact_email": "cs-office@northfield.example.edu"
+  },
+  "020": {
+    "schema_version": 1,
+    "notice_type": "fee_deadline",
+    "issuing_office": "Student Financial Aid Office",
+    "issue_date": "2026-04-05",
+    "deadline": "2026-05-02",
+    "audience": "all_students",
+    "action_required": true,
+    "contact_email": "finaid@northfield.example.edu"
+  },
+  "021": {
+    "schema_version": 1,
+    "notice_type": "holiday",
+    "issuing_office": "Controller of Examinations",
+    "issue_date": "2026-01-07",
+    "deadline": null,
+    "audience": "all_students",
+    "action_required": false,
+    "contact_email": null
+  },
+  "022": {
+    "schema_version": 1,
+    "notice_type": "result_publication",
+    "issuing_office": "Office of the Registrar",
+    "issue_date": "2026-11-18",
+    "deadline": "2026-12-12",
+    "audience": "undergraduate",
+    "action_required": true,
+    "contact_email": null
+  },
+  "023": {
+    "schema_version": 1,
+    "notice_type": "class_suspension",
+    "issuing_office": "Office of the Registrar",
+    "issue_date": "2026-08-16",
+    "deadline": null,
+    "audience": "all_students",
+    "action_required": false,
+    "contact_email": null
+  },
+  "024": {
+    "schema_version": 1,
+    "notice_type": "event",
+    "issuing_office": "Office of Admissions",
+    "issue_date": "2026-06-15",
+    "deadline": null,
+    "audience": "graduate",
+    "action_required": false,
+    "contact_email": "admissions@northfield.example.edu"
+  },
+  "025": {
+    "schema_version": 1,
+    "notice_type": "exam_schedule",
+    "issuing_office": "Office of the Registrar",
+    "issue_date": "2026-06-12",
+    "deadline": null,
+    "audience": "graduate",
+    "action_required": false,
+    "contact_email": null
+  },
+  "026": {
+    "schema_version": 1,
+    "notice_type": "admission",
+    "issuing_office": "Office of Admissions",
+    "issue_date": "2026-11-12",
+    "deadline": "2026-12-02",
+    "audience": "undergraduate",
+    "action_required": true,
+    "contact_email": "admissions@northfield.example.edu"
+  },
+  "027": {
+    "schema_version": 1,
+    "notice_type": "scholarship",
+    "issuing_office": "Office of the Registrar",
+    "issue_date": "2026-08-16",
+    "deadline": "2026-08-24",
+    "audience": "undergraduate",
+    "action_required": true,
+    "contact_email": null
+  },
+  "028": {
+    "schema_version": 1,
+    "notice_type": "fee_deadline",
+    "issuing_office": "Department of Computer Science",
+    "issue_date": "2026-06-29",
+    "deadline": "2026-07-18",
+    "audience": "all_students",
+    "action_required": true,
+    "contact_email": "cs-office@northfield.example.edu"
+  },
+  "029": {
+    "schema_version": 1,
+    "notice_type": "holiday",
+    "issuing_office": "Controller of Examinations",
+    "issue_date": "2026-09-29",
+    "deadline": null,
+    "audience": "faculty",
+    "action_required": false,
+    "contact_email": null
+  },
+  "030": {
+    "schema_version": 1,
+    "notice_type": "result_publication",
+    "issuing_office": "Controller of Examinations",
+    "issue_date": "2026-08-08",
+    "deadline": null,
+    "audience": "undergraduate",
+    "action_required": false,
+    "contact_email": "exams@northfield.example.edu"
+  },
+  "031": {
+    "schema_version": 1,
+    "notice_type": "class_suspension",
+    "issuing_office": "Controller of Examinations",
+    "issue_date": "2026-01-16",
+    "deadline": null,
+    "audience": "undergraduate",
+    "action_required": false,
+    "contact_email": "exams@northfield.example.edu"
+  },
+  "032": {
+    "schema_version": 1,
+    "notice_type": "event",
+    "issuing_office": "Accounts Office",
+    "issue_date": "2026-09-25",
+    "deadline": null,
+    "audience": "faculty",
+    "action_required": false,
+    "contact_email": null
+  },
+  "033": {
+    "schema_version": 1,
+    "notice_type": "exam_schedule",
+    "issuing_office": "Controller of Examinations",
+    "issue_date": "2026-09-22",
+    "deadline": null,
+    "audience": "graduate",
+    "action_required": false,
+    "contact_email": null
+  },
+  "034": {
+    "schema_version": 1,
+    "notice_type": "admission",
+    "issuing_office": "Office of Admissions",
+    "issue_date": "2026-04-17",
+    "deadline": "2026-05-17",
+    "audience": "graduate",
+    "action_required": true,
+    "contact_email": "admissions@northfield.example.edu"
+  },
+  "035": {
+    "schema_version": 1,
+    "notice_type": "scholarship",
+    "issuing_office": "Controller of Examinations",
+    "issue_date": "2026-09-10",
+    "deadline": "2026-09-17",
+    "audience": "undergraduate",
+    "action_required": true,
+    "contact_email": null
+  },
+  "036": {
+    "schema_version": 1,
+    "notice_type": "fee_deadline",
+    "issuing_office": "Controller of Examinations",
+    "issue_date": "2026-02-25",
+    "deadline": "2026-03-05",
+    "audience": "all_students",
+    "action_required": true,
+    "contact_email": "exams@northfield.example.edu"
+  },
+  "037": {
+    "schema_version": 1,
+    "notice_type": "holiday",
+    "issuing_office": "Department of Computer Science",
+    "issue_date": "2026-09-26",
+    "deadline": null,
+    "audience": "faculty",
+    "action_required": false,
+    "contact_email": "cs-office@northfield.example.edu"
+  },
+  "038": {
+    "schema_version": 1,
+    "notice_type": "result_publication",
+    "issuing_office": "Controller of Examinations",
+    "issue_date": "2026-06-03",
+    "deadline": "2026-06-28",
+    "audience": "undergraduate",
+    "action_required": true,
+    "contact_email": "exams@northfield.example.edu"
+  },
+  "039": {
+    "schema_version": 1,
+    "notice_type": "class_suspension",
+    "issuing_office": "Office of Student Affairs",
+    "issue_date": "2026-10-07",
+    "deadline": null,
+    "audience": "all_students",
+    "action_required": false,
+    "contact_email": "studentaffairs@northfield.example.edu"
+  },
+  "040": {
+    "schema_version": 1,
+    "notice_type": "event",
+    "issuing_office": "Office of Student Affairs",
+    "issue_date": "2026-07-15",
+    "deadline": "2026-07-26",
+    "audience": "faculty",
+    "action_required": true,
+    "contact_email": "studentaffairs@northfield.example.edu"
+  },
+  "041": {
+    "schema_version": 1,
+    "notice_type": "exam_schedule",
+    "issuing_office": "Student Financial Aid Office",
+    "issue_date": "2026-05-19",
+    "deadline": null,
+    "audience": "graduate",
+    "action_required": false,
+    "contact_email": "finaid@northfield.example.edu"
+  },
+  "042": {
+    "schema_version": 1,
+    "notice_type": "admission",
+    "issuing_office": "Accounts Office",
+    "issue_date": "2026-08-26",
+    "deadline": "2026-09-24",
+    "audience": "undergraduate",
+    "action_required": true,
+    "contact_email": "accounts@northfield.example.edu"
+  },
+  "043": {
+    "schema_version": 1,
+    "notice_type": "scholarship",
+    "issuing_office": "Student Financial Aid Office",
+    "issue_date": "2026-09-21",
+    "deadline": "2026-10-19",
+    "audience": "graduate",
+    "action_required": true,
+    "contact_email": null
+  },
+  "044": {
+    "schema_version": 1,
+    "notice_type": "fee_deadline",
+    "issuing_office": "Office of Student Affairs",
+    "issue_date": "2026-07-02",
+    "deadline": "2026-07-31",
+    "audience": "all_students",
+    "action_required": true,
+    "contact_email": null
+  },
+  "045": {
+    "schema_version": 1,
+    "notice_type": "holiday",
+    "issuing_office": "Student Financial Aid Office",
+    "issue_date": "2026-05-22",
+    "deadline": null,
+    "audience": "all_students",
+    "action_required": false,
+    "contact_email": "finaid@northfield.example.edu"
+  },
+  "046": {
+    "schema_version": 1,
+    "notice_type": "result_publication",
+    "issuing_office": "Office of Admissions",
+    "issue_date": "2026-06-04",
+    "deadline": null,
+    "audience": "undergraduate",
+    "action_required": false,
+    "contact_email": "admissions@northfield.example.edu"
+  },
+  "047": {
+    "schema_version": 1,
+    "notice_type": "class_suspension",
+    "issuing_office": "Accounts Office",
+    "issue_date": "2026-09-15",
+    "deadline": null,
+    "audience": "undergraduate",
+    "action_required": false,
+    "contact_email": "accounts@northfield.example.edu"
+  },
+  "048": {
+    "schema_version": 1,
+    "notice_type": "event",
+    "issuing_office": "Controller of Examinations",
+    "issue_date": "2026-06-25",
+    "deadline": null,
+    "audience": "all_students",
+    "action_required": false,
+    "contact_email": null
+  },
+  "049": {
+    "schema_version": 1,
+    "notice_type": "exam_schedule",
+    "issuing_office": "Office of the Registrar",
+    "issue_date": "2026-04-22",
+    "deadline": null,
+    "audience": "graduate",
+    "action_required": false,
+    "contact_email": "registrar@northfield.example.edu"
+  },
+  "050": {
+    "schema_version": 1,
+    "notice_type": "admission",
+    "issuing_office": "Controller of Examinations",
+    "issue_date": "2026-06-22",
+    "deadline": "2026-07-13",
+    "audience": "undergraduate",
+    "action_required": true,
+    "contact_email": "exams@northfield.example.edu"
+  }
+}

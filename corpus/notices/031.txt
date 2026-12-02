@@ -1,0 +1,7 @@
+Controller of Examinations
+Notice
+Date: 16 January 2026
+
+Due to a power outage, classes for all undergraduate students are suspended on 24 January 2026. Make-up classes will be announced later.
+
+For queries, contact exams@northfield.example.edu.

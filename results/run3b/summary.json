@@ -1,0 +1,181 @@
+{
+  "complete": true,
+  "tasks": 20,
+  "trials_per_task": 3,
+  "attempts": 60,
+  "pass@3": 0.8,
+  "pass^3": 0.55,
+  "per_trial_pass_rate": 0.65,
+  "counts": {
+    "tasks_with_>=1_pass": 16,
+    "tasks_with_3_passes": 11,
+    "successful_trials": 39,
+    "trials": 60
+  },
+  "status_counts": {
+    "completed": 48,
+    "malformed_reply": 12
+  },
+  "failure_reasons": {
+    "malformed_reply": 12,
+    "hallucinated_deadline": 3,
+    "missing_field": 2,
+    "wrong_deadline": 2,
+    "missed_deadline": 2
+  },
+  "failure_examples": {
+    "missing_field": [
+      "T02",
+      "T02"
+    ],
+    "wrong_deadline": [
+      "T02",
+      "T20"
+    ],
+    "missed_deadline": [
+      "T04",
+      "T05"
+    ],
+    "malformed_reply": [
+      "T05",
+      "T06",
+      "T13",
+      "T13",
+      "T13"
+    ],
+    "hallucinated_deadline": [
+      "T06",
+      "T07",
+      "T07"
+    ]
+  },
+  "elapsed_ms": {
+    "median": 26595.5,
+    "p95_nearest_rank": 58319,
+    "max": 78059
+  },
+  "steps_mean": 2.8,
+  "tool_calls_mean": 1.8,
+  "tokens": {
+    "input_total": 132015,
+    "output_total": 5285,
+    "attempts_with_usage": 60,
+    "attempts_without_usage": 0
+  },
+  "cost_usd": {
+    "total_where_available": 0.014787000000000002,
+    "attempts_priced": 60,
+    "attempts_unpriced": 0
+  },
+  "pass_rate_by_task_kind": {
+    "deadline_absent": 0.3333333333333333,
+    "deadline_multi_date": 0.6,
+    "direct_lookup": 1.0,
+    "list": 1.0,
+    "missing": 1.0,
+    "recovery": 0.3333333333333333,
+    "search": 0.25
+  },
+  "per_task": {
+    "T01": {
+      "kind": "deadline_multi_date",
+      "passes": 3,
+      "trials": 3
+    },
+    "T02": {
+      "kind": "deadline_multi_date",
+      "passes": 0,
+      "trials": 3
+    },
+    "T03": {
+      "kind": "deadline_multi_date",
+      "passes": 3,
+      "trials": 3
+    },
+    "T04": {
+      "kind": "deadline_multi_date",
+      "passes": 2,
+      "trials": 3
+    },
+    "T05": {
+      "kind": "deadline_multi_date",
+      "passes": 1,
+      "trials": 3
+    },
+    "T06": {
+      "kind": "deadline_absent",
+      "passes": 1,
+      "trials": 3
+    },
+    "T07": {
+      "kind": "deadline_absent",
+      "passes": 1,
+      "trials": 3
+    },
+    "T08": {
+      "kind": "direct_lookup",
+      "passes": 3,
+      "trials": 3
+    },
+    "T09": {
+      "kind": "direct_lookup",
+      "passes": 3,
+      "trials": 3
+    },
+    "T10": {
+      "kind": "direct_lookup",
+      "passes": 3,
+      "trials": 3
+    },
+    "T11": {
+      "kind": "direct_lookup",
+      "passes": 3,
+      "trials": 3
+    },
+    "T12": {
+      "kind": "direct_lookup",
+      "passes": 3,
+      "trials": 3
+    },
+    "T13": {
+      "kind": "search",
+      "passes": 0,
+      "trials": 3
+    },
+    "T14": {
+      "kind": "search",
+      "passes": 0,
+      "trials": 3
+    },
+    "T15": {
+      "kind": "search",
+      "passes": 0,
+      "trials": 3
+    },
+    "T16": {
+      "kind": "search",
+      "passes": 3,
+      "trials": 3
+    },
+    "T17": {
+      "kind": "list",
+      "passes": 3,
+      "trials": 3
+    },
+    "T18": {
+      "kind": "list",
+      "passes": 3,
+      "trials": 3
+    },
+    "T19": {
+      "kind": "missing",
+      "passes": 3,
+      "trials": 3
+    },
+    "T20": {
+      "kind": "recovery",
+      "passes": 1,
+      "trials": 3
+    }
+  }
+}
